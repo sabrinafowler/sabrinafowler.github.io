@@ -5,9 +5,9 @@ permalink: /about2/
 author_profile: true
 ---
 
-I am a Mathematics PhD Candidate at the University of Nebraska-Lincoln (expected December 2026), advised by Eloísa Grifo. My research focuses on neural ideals in commutative algebra, with the aim of applying these algebraic tools to analyze deep learning models, bridging pure mathematics with practical machine learning applications.
+I am a Mathematics PhD Candidate at the University of Nebraska-Lincoln (expected December 2026), advised by Eloísa Grifo. My research in combinatorial commutative algebra focuses on developing novel methods to identify polarized neural ideals.
 
-Since 2024, I have been a Research Intern at the Georgia Tech Research Institute, where I develop machine learning solutions for defense-oriented research programs. My work there includes designing deep learning models for anomaly detection and classification, processing large-scale datasets, and applying mathematical frameworks like sheaf theory to network security analysis.
+Since 2024, I have been a Research Intern at the Georgia Tech Research Institute, where I develop machine learning solutions for defense-oriented research programs. My work there includes designing deep learning models for anomaly detection and classification, processing large-scale datasets, and applying my technical skills so digital humanities projects.
 
 I hold a BS in Applied Mathematics with minors in Computer Science and Spanish from Missouri State University, along with an MS in Mathematics. My technical background spans Python (PyTorch, TensorFlow, scikit-learn), C++, SQL, and computational algebra systems. I am driven to apply my mathematical and computational expertise to national security challenges, particularly in geospatial intelligence, pattern recognition, and data-driven analysis.
 
